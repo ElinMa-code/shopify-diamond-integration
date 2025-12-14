@@ -1,0 +1,13 @@
+# IDE
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment / secrets
+.env
+config.py
+
+# OS
+.DS_Store
